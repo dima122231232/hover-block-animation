@@ -73,8 +73,8 @@ body {
     position: absolute;
     top: 0;
     left: 0;
-    width: 20px;
-    height: 20px;
+    width: 18px;
+    height: 18px;
     transform: translate(-95%, -95%);
     transform-origin: 0 0;
     clip-path: polygon(0 0, 0 0, 0 0, 0 0);
@@ -147,21 +147,22 @@ body {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    overflow: hidden;
+    /* overflow: hidden; */
+    /* border: 1px solid #98FE00; */
 }
 
 .lm-icn svg {
     width: 9px;
-    height: auto;
-    transform: translate(-120%, 120%);
+    height: 9px;
+    transform: translate(-70%, 70%);
     opacity: 0;
-    transition: transform 0.4s ease .1s , opacity .5s ease;
-    will-change: transform, opacity;
+    transition: transform .5s ease .2s, opacity .5s ease .2s;
+    will-change: transform;
 }
 
 .lm-icn path {
     stroke: var(--lm-200);
-    stroke-width: .5;
+    stroke-width: .2;
 }
 
 .lm-pill.is-visible .lm-icn svg,
